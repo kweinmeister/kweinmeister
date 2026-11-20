@@ -5,10 +5,10 @@
 
 ### Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [How LLM routing strategies compare](https://medium.com/google-cloud/how-llm-routing-strategies-compare-7ea3d03514e3?source=rss-56d387899b8b------2)
 - [Routing models with the Gemini Decisions API](https://medium.com/google-cloud/routing-models-with-the-gemini-decisions-api-6c6a0a043aef?source=rss-56d387899b8b------2)
 - [Can AI fix its own slop? I tested 7 “humanizer” skills](https://medium.com/google-cloud/can-ai-fix-its-own-slop-i-tested-7-humanizer-skills-670d2f64d22c?source=rss-56d387899b8b------2)
 - [When to use a diffusion LLM: I compared DiffusionGemma and Gemma 4](https://medium.com/google-cloud/when-to-use-a-diffusion-llm-i-compared-diffusiongemma-and-gemma-4-0e5704b67458?source=rss-56d387899b8b------2)
-- [How I automate 95% of my video workflow with AI coding agents](https://medium.com/google-cloud/how-i-automate-95-of-my-video-workflow-with-ai-coding-agents-90dd4a87c53f?source=rss-56d387899b8b------2)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
