@@ -5,10 +5,10 @@
 
 ### Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Laravel Go in Practice: Building a Gemini-Backed API on Cloud Run](https://medium.com/google-cloud/laravel-go-in-practice-building-a-gemini-backed-api-on-cloud-run-302cce3f88b3?source=rss-56d387899b8b------2)
 - [How to Test Any AI Word Habit: A Gemini 4 Case Study](https://medium.com/google-cloud/how-to-test-any-ai-word-habit-a-gemini-4-case-study-38742144d720?source=rss-56d387899b8b------2)
 - [How LLM routing strategies compare](https://medium.com/google-cloud/how-llm-routing-strategies-compare-7ea3d03514e3?source=rss-56d387899b8b------2)
 - [Routing models with the Gemini Decisions API](https://medium.com/google-cloud/routing-models-with-the-gemini-decisions-api-6c6a0a043aef?source=rss-56d387899b8b------2)
-- [Can AI fix its own slop? I tested 7 “humanizer” skills](https://medium.com/google-cloud/can-ai-fix-its-own-slop-i-tested-7-humanizer-skills-670d2f64d22c?source=rss-56d387899b8b------2)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
